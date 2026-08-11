@@ -29,7 +29,7 @@ Las reglas de seguridad están organizadas como archivos de referencia que el ag
 ### Claude Code
 
 ```bash
-npx skills add https://github.com/TU-USUARIO/vibe-security-skill-es --skill vibe-security
+npx skills add https://github.com/aschelstraete/vibe-security-checker --skill vibe-security
 ```
 
 Si `npx` no está disponible, instala Node.js primero: `brew install node` (macOS) o descárgalo desde [nodejs.org](https://nodejs.org).
@@ -37,7 +37,7 @@ Si `npx` no está disponible, instala Node.js primero: `brew install node` (macO
 ### OpenAI Codex
 
 ```bash
-npx skills add https://github.com/TU-USUARIO/vibe-security-skill-es --skill vibe-security
+npx skills add https://github.com/aschelstraete/vibe-security-checker --skill vibe-security
 ```
 
 Selecciona "Codex" cuando te pregunte por la plataforma del agente.
