@@ -1,0 +1,8 @@
+interface:
+  display_name: "Vibe Security"
+  short_description: "Audita apps vibe-coded en busca de vulnerabilidades de seguridad comunes."
+  brand_color: "#DC2626"
+  default_prompt: "Usa $vibe-security para auditar mi proyecto en busca de problemas de seguridad."
+
+policy:
+  allow_implicit_invocation: true
